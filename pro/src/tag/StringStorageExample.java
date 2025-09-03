@@ -10,7 +10,7 @@ public class StringStorageExample {
         Scanner scanner = new Scanner(System.in);
         
         System.out.println("문자열을 입력하세요. 종료하려면 'exit'를 입력하세요.");
-
+//주석
         // 사용자로부터 문자열을 계속 입력받음
         while (true) {
             System.out.print("입력: ");
